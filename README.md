@@ -1,7 +1,11 @@
-# phd-research-implementation
+# social-network-analysis-and-community-detection
+This repository summarizes my research journey on community detection in social networks, starting from combining topology and user interaction-based on local and global path similarity methods and extending toward graph representation learning and AI-based approaches.
+
+## phd-research-implementation
+
 This repository contains the implementation of my PhD thesis work in Software Engineering.
 
-## 🎯 Research Focus
+### 🎯 Research Focus
 
 This work focuses on:
 - Proposing a robust community detection method in social networks
@@ -10,7 +14,7 @@ This work focuses on:
 - Expanding the community based on connected users and unconnected users
 - Comparison of classical and hybrid approaches
 
-## 🧠 Methods
+### 🧠 Methods
 
 The following methods are compared:
 
@@ -20,15 +24,17 @@ The following methods are compared:
 - LDA model: In this method, communities are identified based on criteria based on user structure and interactions.
 - CDILPV (our proposed thesis model)
 
-## 📊 Evaluation Metrics
+### 📊 Evaluation Metrics
 
 - Modularity
 - NMI (Normalized Mutual Information)
 - Adjusted Rand Index (ARI)
 - 
-## 📁 Dataset
+### 📁 Dataset
 
 Experiments are conducted on:
 - Higgs Twitter
-- Flickr 
+- Flickr
+
+## Publications
 
