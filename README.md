@@ -1,18 +1,15 @@
 # social-network-analysis-and-community-detection
 This repository summarizes my research journey on community detection in social networks, starting from combining topology and user interaction-based on local and global path similarity methods and extending toward graph representation learning and AI-based approaches.
 
-## phd-research-implementation
+## 🎯 My phd research
 
-This repository contains the implementation of my PhD thesis work in Software Engineering.
+My phd research focuses on:
 
-### 🎯 Research Focus
-
-This work focuses on:
-- Proposing a robust community detection method in social networks
+- Community detection method in social networks
 - Improving user interaction degree by applying interactions between common neighbors
-- Effective combination of Similarity local path index, user interaction and Data mining methods
+- Effective combination of user interaction, network topology and data mining methods
 - Expanding the community based on connected users and unconnected users
-- Comparison of classical and hybrid approaches
+- Data analysis and Comparison of other approaches and our method
 
 ### 🧠 Methods
 
